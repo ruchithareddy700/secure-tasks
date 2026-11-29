@@ -227,3 +227,5 @@ venv/
 *.db
 instance/
 security.log
+# Deliberately vulnerable SAST demonstration
+sast_demo/
