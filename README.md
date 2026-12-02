@@ -1,4 +1,4 @@
-# SecureTasks — Secure Task Manager
+# SecureTasks : Secure Task Manager
 
 ## Project Title and Overview
 
